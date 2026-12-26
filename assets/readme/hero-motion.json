@@ -1,0 +1,91 @@
+{
+  "width": 1200,
+  "fps": 30,
+  "duration": 5.2,
+  "colors": 256,
+  "dither": "none",
+  "transparent_color": "#ff00ff",
+  "clip_to_base_alpha": true,
+  "max_size_mb": 2.0,
+  "reveals": [
+    {
+      "id": "accent-rule",
+      "axis": "x",
+      "start": 0.15,
+      "end": 0.95,
+      "exit": {
+        "start": 4.45,
+        "end": 5.1
+      }
+    },
+    {
+      "id": "bridge-connector",
+      "axis": "y",
+      "start": 1.15,
+      "end": 1.65,
+      "exit": {
+        "start": 4.45,
+        "end": 5.05
+      }
+    }
+  ],
+  "layers": [
+    {
+      "id": "hs-emblem",
+      "enter": {
+        "start": 0.25,
+        "end": 1.0,
+        "from": [
+          0,
+          -14
+        ]
+      },
+      "exit": {
+        "start": 4.45,
+        "end": 5.12,
+        "to": [
+          0,
+          -10
+        ]
+      }
+    },
+    {
+      "id": "track-bim",
+      "enter": {
+        "start": 0.5,
+        "end": 1.25,
+        "from": [
+          34,
+          0
+        ]
+      },
+      "exit": {
+        "start": 4.45,
+        "end": 5.12,
+        "to": [
+          24,
+          0
+        ]
+      }
+    },
+    {
+      "id": "track-dev",
+      "enter": {
+        "start": 0.8,
+        "end": 1.55,
+        "from": [
+          34,
+          0
+        ]
+      },
+      "exit": {
+        "start": 4.45,
+        "end": 5.12,
+        "to": [
+          24,
+          0
+        ]
+      }
+    }
+  ]
+}

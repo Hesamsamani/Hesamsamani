@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="380" viewBox="0 0 1200 380"
+     role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Hesam Samani — BIM Specialist &amp; Open-Source Tool Builder</title>
+  <desc id="hero-desc">Architectural blueprint and precision engineering header for Hesam Samani in Hasselt, Belgium: 4+ years Revit across Architecture, Structure, and MEP (LOD 350-400, ISO 19650), 3x Autodesk Certified Professional, and 12 shipped open-source tools including Distilmark, ZiroBam, API-Meter, CourseraGrab, and Meta Quest 3 Debloater.</desc>
+
+  <defs>
+    <pattern id="bp-grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0e1a2e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="rule-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2ee8c8"/>
+      <stop offset="100%" stop-color="#5ce1ff"/>
+    </linearGradient>
+    <clipPath id="sheet-clip-dark">
+      <rect x="0" y="0" width="1200" height="380" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base Rounded Blueprint Canvas -->
+  <g id="base-sheet" clip-path="url(#sheet-clip-dark)">
+    <rect x="0" y="0" width="1200" height="380" rx="16" fill="#050a14"/>
+    <rect x="0" y="0" width="1200" height="380" fill="url(#bp-grid-dark)"/>
+
+    <!-- Crisp architectural sheet frame with aligned L-registration corners -->
+    <rect x="16" y="16" width="1168" height="348" rx="3" fill="none" stroke="#1e2f47" stroke-width="1.25"/>
+    
+    <path d="M 16 30 V 16 H 30
+             M 1170 16 H 1184 V 30
+             M 16 350 V 364 H 30
+             M 1170 364 H 1184 V 350"
+          fill="none" stroke="#2ee8c8" stroke-width="2.0" stroke-linecap="square"/>
+
+    <!-- Top drafting sheet header strip -->
+    <line x1="16" y1="56" x2="1184" y2="56" stroke="#1e2f47" stroke-width="1"/>
+    <circle cx="46" cy="36" r="4.5" fill="#34d399"/>
+    <text x="62" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, 'Ubuntu Mono', 'DejaVu Sans Mono', monospace" font-size="16" font-weight="400" fill="#8ba1ba" letter-spacing="0.8">HASSELT, BELGIUM  ·  50.93°N 5.34°E</text>
+    <text x="1154" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, 'Ubuntu Mono', 'DejaVu Sans Mono', monospace" font-size="16" font-weight="400" fill="#8ba1ba" letter-spacing="0.8">SHEET 01  ·  BIM × OPEN TOOLS</text>
+
+    <!-- Vertical drafting partition -->
+    <line x1="712" y1="56" x2="712" y2="364" stroke="#1e2f47" stroke-width="1"/>
+
+    <!-- LEFT ZONE: Identity & Title Block -->
+    <g id="title-block">
+      <text x="44" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, 'Ubuntu Mono', 'DejaVu Sans Mono', monospace" font-size="18" font-weight="700" fill="#2ee8c8" letter-spacing="1.6">BIM SPECIALIST  ·  OPEN-SOURCE TOOL BUILDER</text>
+
+      <text x="44" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Ubuntu Sans', 'Ubuntu', 'DejaVu Sans', sans-serif" font-size="60" font-weight="800" fill="#f1f5f9" letter-spacing="-1.2">Hesam Samani</text>
+
+      <!-- Static subtle track under the animated drafting accent rule -->
+      <rect x="44" y="178" width="320" height="4" rx="2" fill="#1e2f47"/>
+
+      <text x="44" y="218" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Ubuntu Sans', 'Ubuntu', 'DejaVu Sans', sans-serif" font-size="22" font-weight="400" fill="#c2d0e0">Revit Architecture, Structure &amp; MEP delivery (ISO 19650)</text>
+      <text x="44" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Ubuntu Sans', 'Ubuntu', 'DejaVu Sans', sans-serif" font-size="22" font-weight="400" fill="#c2d0e0">and offline-first desktop &amp; web tools built in the open.</text>
+
+      <!-- Architectural Drawing Title Block Metadata Bar -->
+      <rect x="44" y="278" width="632" height="68" rx="3" fill="#0a1220" stroke="#1e2f47" stroke-width="1.25"/>
+      <line x1="255" y1="278" x2="255" y2="346" stroke="#1e2f47" stroke-width="1"/>
+      <line x1="466" y1="278" x2="466" y2="346" stroke="#1e2f47" stroke-width="1"/>
+
+      <text x="64" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, 'Ubuntu Mono', 'DejaVu Sans Mono', monospace" font-size="15" font-weight="400" fill="#8ba1ba" letter-spacing="0.6">BIM EXPERIENCE</text>
+      <text x="64" y="332" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Ubuntu Sans', 'Ubuntu', 'DejaVu Sans', sans-serif" font-size="21" font-weight="700" fill="#f1f5f9">4+ yrs · LOD 400</text>
+
+      <text x="275" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, 'Ubuntu Mono', 'DejaVu Sans Mono', monospace" font-size="15" font-weight="400" fill="#8ba1ba" letter-spacing="0.6">CERTIFICATIONS</text>
+      <text x="275" y="332" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Ubuntu Sans', 'Ubuntu', 'DejaVu Sans', sans-serif" font-size="21" font-weight="700" fill="#f1f5f9">3× Autodesk ACP</text>
+
+      <text x="486" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, 'Ubuntu Mono', 'DejaVu Sans Mono', monospace" font-size="15" font-weight="400" fill="#8ba1ba" letter-spacing="0.6">OPEN SOURCE</text>
+      <text x="486" y="332" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Ubuntu Sans', 'Ubuntu', 'DejaVu Sans', sans-serif" font-size="21" font-weight="700" fill="#2ee8c8">12 Public Tools</text>
+    </g>
+
+    <!-- RIGHT ZONE: Static schematic backdrop target ring -->
+    <g id="schematic-frame">
+      <rect x="742" y="74" width="416" height="72" rx="3" fill="#0f1a2e" stroke="#1e2f47" stroke-width="1.25"/>
+      <!-- Drafting crosshairs behind HS emblem -->
+      <line x1="794" y1="80" x2="794" y2="140" stroke="#2d486b" stroke-width="1" stroke-dasharray="3 3"/>
+      <line x1="762" y1="110" x2="826" y2="110" stroke="#2d486b" stroke-width="1" stroke-dasharray="3 3"/>
+      <text x="844" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Ubuntu Sans', 'Ubuntu', 'DejaVu Sans', sans-serif" font-size="20" font-weight="700" fill="#f1f5f9">Dual-Discipline Practice</text>
+      <text x="844" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, 'Ubuntu Mono', 'DejaVu Sans Mono', monospace" font-size="17" font-weight="400" fill="#8ba1ba">hesamsamani.me · .codes</text>
+    </g>
+  </g>
+
+  <!-- ANIMATED LAYER 1: Drafting highlight rule reveal -->
+  <g id="accent-rule">
+    <rect x="44" y="178" width="320" height="4" rx="2" fill="url(#rule-grad-dark)"/>
+  </g>
+
+  <!-- ANIMATED LAYER 2: Isometric HS Monogram settling into crosshairs -->
+  <g id="hs-emblem">
+    
+    <g transform="translate(794 110) scale(0.56)">
+      <!-- Isometric wireframe depth struts -->
+      <g fill="none" stroke="#2ee8c8" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round">
+        <polyline points="-26,-42 -2,-22"/>
+        <polyline points="2,-22 26,-42"/>
+        <polyline points="-26,42 -2,22"/>
+        <polyline points="2,22 26,42"/>
+        <line x1="-26" y1="2" x2="-42" y2="10"/>
+        <line x1="26" y1="-2" x2="42" y2="-10"/>
+        <line x1="-26" y1="-42" x2="-26" y2="4"/>
+        <line x1="26" y1="-4" x2="26" y2="42"/>
+      </g>
+      <!-- Interlocking H + S architectural ribbon -->
+      <g fill="#f1f5f9">
+        <rect x="-36" y="-42" width="10" height="44" rx="1"/>
+        <path d="M -22,-24 H 26 V -42 H 36 V -14 H -12 V -4 H 42 V 4 H -22 Z"/>
+        <path d="M 22,24 H -26 V 42 H -36 V 14 H 12 V 4 H -42 V -4 H 22 Z"/>
+        <rect x="26" y="-2" width="10" height="44" rx="1"/>
+      </g>
+      <circle cx="-36" cy="-42" r="2.4" fill="#2ee8c8"/>
+      <circle cx="36" cy="42" r="2.4" fill="#2ee8c8"/>
+    </g>
+  </g>
+
+  <!-- ANIMATED LAYER 3: BIM & AEC Discipline Card -->
+  <g id="track-bim">
+    <rect x="742" y="164" width="416" height="80" rx="3" fill="#0a1220" stroke="#1e2f47" stroke-width="1.25"/>
+    <rect x="742" y="164" width="5" height="80" fill="#5ce1ff"/>
+    
+    <path d="M 742 173 V 164 H 751
+             M 1149 164 H 1158 V 173
+             M 742 235 V 244 H 751
+             M 1149 244 H 1158 V 235"
+          fill="none" stroke="#5ce1ff" stroke-width="1.6" stroke-linecap="square"/>
+    <text x="766" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Ubuntu Sans', 'Ubuntu', 'DejaVu Sans', sans-serif" font-size="21" font-weight="700" fill="#f1f5f9">BIM &amp; AEC Coordination</text>
+    <text x="766" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, 'Ubuntu Mono', 'DejaVu Sans Mono', monospace" font-size="18" font-weight="400" fill="#8ba1ba">Revit · Navisworks · ISO 19650</text>
+  </g>
+
+  <!-- ANIMATED LAYER 4: Datum bridge connector -->
+  <g id="bridge-connector">
+    <line x1="950" y1="244" x2="950" y2="266" stroke="#2ee8c8" stroke-width="2"/>
+    <polygon points="950,249 956,255 950,261 944,255" fill="#2ee8c8"/>
+  </g>
+
+  <!-- ANIMATED LAYER 5: Open-Source Tools Discipline Card -->
+  <g id="track-dev">
+    <rect x="742" y="266" width="416" height="80" rx="3" fill="#0a1220" stroke="#1e2f47" stroke-width="1.25"/>
+    <rect x="742" y="266" width="5" height="80" fill="#2ee8c8"/>
+    
+    <path d="M 742 275 V 266 H 751
+             M 1149 266 H 1158 V 275
+             M 742 337 V 346 H 751
+             M 1149 346 H 1158 V 337"
+          fill="none" stroke="#2ee8c8" stroke-width="1.6" stroke-linecap="square"/>
+    <text x="766" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Ubuntu Sans', 'Ubuntu', 'DejaVu Sans', sans-serif" font-size="21" font-weight="700" fill="#f1f5f9">Offline-First Open Tools</text>
+    <text x="766" y="328" font-family="ui-monospace, SFMono-Regular, Menlo, 'Ubuntu Mono', 'DejaVu Sans Mono', monospace" font-size="18" font-weight="400" fill="#8ba1ba">Distilmark · ZiroBam · API-Meter</text>
+  </g>
+</svg>
